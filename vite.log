@@ -1,0 +1,646 @@
+[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - `__dirname` (vite.config.ts:12:30). Use `import.meta.dirname` instead
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.[39m
+
+  [32m[1mVITE[22m v8.3.8[39m  [2mready in [0m[1m184[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5199[22m/[39m
+[31m(!) Failed to run dependency scan. Skipping dependency pre-bundling. Error: failed to resolve rolldownOptions.input value: "C:\\Users\\heitor.pereira\\Documents\\Heitor\\ASCII ART\\where-winds-meet-wallpaper\\index.html".
+    at resolvePath (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:28152:29)
+    at async Promise.all (index 0)
+    at async computeEntries (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:28157:41)
+    at async scan (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:28100:19)
+    at async file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:35904:15[39m
+[2m14:04:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m14:04:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mdependency optimized: [33mthree[32m[39m
+[2m14:04:38[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (87,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(87,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+[2m14:04:38[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (73,1): warning X4000: use of potentially uninitialized variable (f_fetchL_int_int2)
+[2m14:05:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m14:05:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:05:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/FigureRenderer.ts[22m
+[2m14:05:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/physics/Cloth.ts[22m
+[2m14:06:11[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m14:06:11[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] [0mExpected a semicolon or an implicit semicolon after a statement, but found none
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/ascii/GlyphAtlas.ts:63:17 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m63 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mt[0m[38;5;249mx[0m[38;5;249m.[0m[38;5;249mf[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m[38;5;249m`[0m[38;5;249m$[0m[38;5;249m{[0m[38;5;249mo[0m[38;5;249mp[0m[38;5;249mt[0m[38;5;249ms[0m[38;5;249m.[0m[38;5;249mw[0m[38;5;249me[0m[38;5;249mi[0m[38;5;249mg[0m[38;5;249mh[0m[38;5;249mt[0m[38;5;249m}[0m[38;5;249m [0m[38;5;249m$[0m[38;5;249m{[0m[38;5;249mf[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249mP[0m[38;5;249mx[0m[38;5;249m}[0m[38;5;249mp[0m[38;5;249mx[0m[38;5;249m [0m[38;5;249m$[0m[38;5;249m{[0m[38;5;249mo[0m[38;5;249mp[0m[38;5;249mt[0m[38;5;249ms[0m[38;5;249m.[0m[38;5;249mf[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249m}[0m[38;5;249m`[0m[38;5;249m;[0m
+ [38;5;240m   │[0m                 │ 
+ [38;5;240m   │[0m                 ╰─ 
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: Try inserting a semicolon here
+[38;5;246m────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/heitor.pereira/Documents/Heitor/ASCII ART/where-winds-meet-wallpaper/src/ascii/GlyphAtlas.ts[39m
+[2m14:06:11[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] [0mExpected a semicolon or an implicit semicolon after a statement, but found none
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/ascii/GlyphAtlas.ts:63:17 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m63 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mt[0m[38;5;249mx[0m[38;5;249m.[0m[38;5;249mf[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m[38;5;249m`[0m[38;5;249m$[0m[38;5;249m{[0m[38;5;249mo[0m[38;5;249mp[0m[38;5;249mt[0m[38;5;249ms[0m[38;5;249m.[0m[38;5;249mw[0m[38;5;249me[0m[38;5;249mi[0m[38;5;249mg[0m[38;5;249mh[0m[38;5;249mt[0m[38;5;249m}[0m[38;5;249m [0m[38;5;249m$[0m[38;5;249m{[0m[38;5;249mf[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249mP[0m[38;5;249mx[0m[38;5;249m}[0m[38;5;249mp[0m[38;5;249mx[0m[38;5;249m [0m[38;5;249m$[0m[38;5;249m{[0m[38;5;249mo[0m[38;5;249mp[0m[38;5;249mt[0m[38;5;249ms[0m[38;5;249m.[0m[38;5;249mf[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249m}[0m[38;5;249m`[0m[38;5;249m;[0m
+ [38;5;240m   │[0m                 │ 
+ [38;5;240m   │[0m                 ╰─ 
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: Try inserting a semicolon here
+[38;5;246m────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/heitor.pereira/Documents/Heitor/ASCII ART/where-winds-meet-wallpaper/src/ascii/GlyphAtlas.ts[39m
+      at transformWithOxc (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:7673:19)
+      at TransformPluginContext.transform (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:7747:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:8636:51)
+      at async loadAndTransform (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:20112:26)
+      at async viteTransformMiddleware (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:20332:20)
+[2m14:06:11[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] [0mExpected a semicolon or an implicit semicolon after a statement, but found none
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/ascii/GlyphAtlas.ts:63:17 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m63 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mt[0m[38;5;249mx[0m[38;5;249m.[0m[38;5;249mf[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m[38;5;249m`[0m[38;5;249m$[0m[38;5;249m{[0m[38;5;249mo[0m[38;5;249mp[0m[38;5;249mt[0m[38;5;249ms[0m[38;5;249m.[0m[38;5;249mw[0m[38;5;249me[0m[38;5;249mi[0m[38;5;249mg[0m[38;5;249mh[0m[38;5;249mt[0m[38;5;249m}[0m[38;5;249m [0m[38;5;249m$[0m[38;5;249m{[0m[38;5;249mf[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249mP[0m[38;5;249mx[0m[38;5;249m}[0m[38;5;249mp[0m[38;5;249mx[0m[38;5;249m [0m[38;5;249m$[0m[38;5;249m{[0m[38;5;249mo[0m[38;5;249mp[0m[38;5;249mt[0m[38;5;249ms[0m[38;5;249m.[0m[38;5;249mf[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249m}[0m[38;5;249m`[0m[38;5;249m;[0m
+ [38;5;240m   │[0m                 │ 
+ [38;5;240m   │[0m                 ╰─ 
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: Try inserting a semicolon here
+[38;5;246m────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/heitor.pereira/Documents/Heitor/ASCII ART/where-winds-meet-wallpaper/src/ascii/GlyphAtlas.ts[39m
+      at transformWithOxc (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:7673:19)
+      at TransformPluginContext.transform (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:7747:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:8636:51)
+      at async loadAndTransform (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:20112:26)
+      at async viteTransformMiddleware (file:///C:/Users/heitor.pereira/Documents/Heitor/ASCII%20ART/where-winds-meet-wallpaper/node_modules/vite/dist/node/chunks/node.js:20332:20)
+[2m14:06:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m14:07:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:07:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m14:07:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:07:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mart.html[22m
+[2m14:07:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/art/warrior.ts[22m
+[2m14:08:06[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/Scarf.ts[22m
+[2m14:08:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/Scarf.ts[22m
+[2m14:15:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/anatomy.ts[22m
+[2m14:15:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: too many regions
+    at new FigureRenderer (http://127.0.0.1:5199/src/character/FigureRenderer.ts?t=1795540503018:205:36)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795540503018:56:17)
+[2m14:15:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/sdf.ts[22m
+[2m14:15:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/FigureRenderer.ts[22m
+[2m14:15:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/sdf.ts[22m
+[2m14:16:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m14:16:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m14:16:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:16:51[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (91,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(91,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(91,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+[2m14:17:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:18:20[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:18:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:19:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:20:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/FigureRenderer.ts[22m
+[2m14:21:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:22:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/anatomy.ts[22m
+[2m14:22:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:22:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:23:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:23:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/physics/WindField.ts[22m
+[2m14:23:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/physics/Cloth.ts[22m
+[2m14:23:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/Scarf.ts[22m
+[2m14:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/physics/Cloth.ts[22m
+[2m14:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/Scarf.ts[22m
+[2m14:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/physics/WindField.ts[22m
+[2m14:24:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/physics/Cloth.ts[22m
+[2m14:25:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/physics/Cloth.ts[22m
+[2m14:25:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/Scarf.ts[22m
+[2m14:27:02[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/anatomy.ts[22m
+[2m14:27:02[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/FigureRenderer.ts[22m
+[2m14:27:02[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:31:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m14:31:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m14:31:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:31:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:31:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:31:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:31:57[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:32:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:32:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Environment.ts[22m
+[2m14:32:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Environment.ts[22m
+[2m14:32:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Environment.ts[22m
+[2m14:32:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Environment.ts[22m
+[2m14:32:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Environment.ts[22m
+[2m14:32:57[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:34:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m14:34:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m14:34:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m14:36:02[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:36:11[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ui/DevPanel.ts[22m
+[2m14:37:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m14:37:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:37:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:37:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m14:37:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:38:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:38:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m14:38:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m14:38:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:38:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:38:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:38:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:38:53[22m [36m[1m[vite][22m[39m [32mvite.config.ts changed, restarting server...[39m
+[2m14:38:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because lockfile has changed
+[2m14:38:54[22m [36m[1m[vite][22m[39m server restarted.
+[2m14:39:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/WhereWindsMeet_EchoesOfTheWind/index.html[22m
+[2m14:42:00[22m [36m[1m[vite][22m[39m [32mvite.config.ts changed, restarting server...[39m
+[2m14:42:00[22m [36m[1m[vite][22m[39m server restarted.
+[2m14:43:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m14:43:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m14:44:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m14:44:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m14:48:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/WhereWindsMeet_EchoesOfTheWind/index.html[22m
+[2m15:05:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m15:05:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m15:05:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m15:06:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/debug/DebugTools.ts[22m
+[2m15:06:15[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (94,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(94,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(94,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+[2m15:06:15[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (73,1): warning X4000: use of potentially uninitialized variable (f_fetchL_int_int2)
+[2m15:06:35[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (94,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(94,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(94,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+[2m15:06:35[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (73,1): warning X4000: use of potentially uninitialized variable (f_fetchL_int_int2)
+[2m15:08:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Settings.ts[22m
+[2m15:08:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:09:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/debug/DebugTools.ts[22m
+[2m15:09:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m15:09:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m15:09:58[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+[2m15:11:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m15:12:12[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m15:12:12[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m15:12:15[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+[2m15:12:30[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m15:12:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m15:13:12[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:13:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:13:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m15:14:04[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+[2m15:14:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:14:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:16:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:16:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:17:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:17:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:18:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/GlyphAtlas.ts[22m
+[2m15:18:30[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:18:30[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Settings.ts[22m
+[2m15:18:30[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:18:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:20:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/Scarf.ts[22m
+[2m15:20:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:20:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Settings.ts[22m
+[2m15:20:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:20:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:20:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:20:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544450683:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544450683:51:17)
+[2m15:20:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:20:57[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:20:57[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:20:57[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:20:57[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544456283:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544456283:51:17)
+[2m15:21:01[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+[2m15:21:02[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (73,1): warning X4000: use of potentially uninitialized variable (f_fetchL_int_int2)
+[2m15:21:19[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:21:19[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:21:19[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:21:19[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795544456283:137:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795544456283:51:17)
+[2m15:21:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:21:33[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:21:33[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:21:33[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:21:33[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795544492126:137:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795544492126:51:17)
+[2m15:21:57[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:21:57[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:21:57[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:21:57[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544492126:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544492126:51:17)
+[2m15:22:03[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:22:03[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:22:03[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:22:03[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544492126:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544492126:51:17)
+[2m15:22:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Settings.ts[22m
+[2m15:22:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m15:22:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Presets.ts[22m
+[2m15:22:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:22:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:22:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:22:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544554860:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544554860:50:17)
+[2m15:22:39[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:22:39[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:22:39[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:22:39[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544554860:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544554860:50:17)
+[2m15:24:30[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+(98,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value
+[2m15:24:30[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.WebGLProgram: Program Info Log: (73,1): warning X4000: use of potentially uninitialized variable (f_fetchL_int_int2)
+[2m15:25:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/debug/DebugTools.ts[22m
+[2m15:25:15[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:25:15[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:25:15[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:25:15[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:25:15[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:25:15[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544554860:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544714465:50:17)
+[2m15:26:02[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:26:02[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:26:02[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:26:02[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:26:02[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:26:02[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544554860:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544714465:50:17)
+[2m15:26:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:26:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:26:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:26:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Web page caused context loss and was blocked
+[2m15:26:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:26:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544554860:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544714465:50:17)
+[2m15:26:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/WhereWindsMeet_EchoesOfTheWind/index.html[22m
+[2m15:26:59[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:26:59[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:26:59[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:26:59[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544554860:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544714465:50:17)
+[2m15:27:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/particles/ParticleSystem.ts[22m
+[2m15:27:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:27:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:27:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:27:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544861069:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544861069:50:17)
+[2m15:27:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Environment.ts[22m
+[2m15:27:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:27:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:27:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:27:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544871213:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544871213:50:17)
+[2m15:30:38[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:30:38[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:30:38[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:30:38[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795544871213:137:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795544871213:50:17)
+[2m15:31:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:31:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Settings.ts[22m
+[2m15:31:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:31:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:31:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:31:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:31:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795545067681:155:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795545067681:50:17)
+[2m15:31:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:31:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:31:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:31:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:31:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795545075578:155:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795545075578:50:17)
+[2m15:34:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:34:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:34:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:34:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795545075578:155:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795545075578:50:17)
+[2m15:36:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:36:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:36:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:36:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795545075578:155:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795545075578:50:17)
+[2m15:37:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/StandingFigure.ts[22m
+[2m15:37:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:37:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Settings.ts[22m
+[2m15:37:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:37:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:37:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:37:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795545447297:155:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795545447297:50:17)
+[2m15:37:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:37:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:37:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:37:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:37:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795545454337:155:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795545454337:50:17)
+[2m15:47:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:47:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:47:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:47:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795545454337:155:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795545454337:50:17)
+[2m15:47:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/WhereWindsMeet_EchoesOfTheWind/index.html[22m
+[2m15:53:12[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:53:12[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:53:12[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:53:12[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://127.0.0.1:5199/src/engine/Engine.ts?t=1795545454337:155:19)
+    at boot (http://127.0.0.1:5199/src/main.ts?t=1795545454337:50:17)
+[2m15:53:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:53:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:53:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:53:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795545454337:155:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795545454337:50:17)
+[2m15:55:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m15:55:10[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:55:10[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:55:10[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:55:10[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795546503183:155:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795546503183:50:17)
+[2m15:59:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m15:59:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:59:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:59:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:59:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795546743791:155:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795546743791:50:17)
+[2m15:59:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Settings.ts[22m
+[2m15:59:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Presets.ts[22m
+[2m15:59:21[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:59:21[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:59:21[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:59:21[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795546759484:155:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795546759484:50:17)
+[2m15:59:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:59:38[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:59:38[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:59:38[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:59:38[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795546775154:158:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795546775154:50:17)
+[2m15:59:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m15:59:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Tree.ts[22m
+[2m15:59:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m15:59:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:59:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:59:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:59:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795546782248:158:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795546782248:50:17)
+[2m15:59:54[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:59:54[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m15:59:54[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m15:59:54[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795546782248:158:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795546785861:51:17)
+[2m16:01:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m16:01:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m16:01:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m16:01:47[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:01:47[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:01:47[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:01:47[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795546896139:158:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795546896139:51:17)
+[2m16:02:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Tree.ts[22m
+[2m16:02:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m16:02:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:02:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:02:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:02:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795546957361:158:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795546957361:51:17)
+[2m16:04:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m16:04:20[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:04:20[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:04:20[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:04:20[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795547057657:158:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795547057657:51:17)
+[2m16:04:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m16:04:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m16:04:33[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:04:33[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:04:33[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:04:33[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795547065605:158:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795547065605:51:17)
+[2m16:05:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m16:05:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:05:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:05:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:05:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795547137494:158:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795547137494:51:17)
+[2m16:07:00[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m16:07:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:07:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:07:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:07:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795547220195:158:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795547220195:51:17)
+[2m16:09:20[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m16:09:20[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m16:09:23[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:09:23[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:09:23[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:09:23[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795547360827:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795547360827:51:17)
+[2m16:13:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/StandingFigure.ts[22m
+[2m16:13:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m16:13:13[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:13:13[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:13:13[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:13:13[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795547588950:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795547588950:51:17)
+[2m16:13:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m16:13:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/ascii/AsciiPass.ts[22m
+[2m16:13:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m16:13:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:13:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:13:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:13:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795547601962:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795547601962:51:17)
+[2m16:14:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m16:14:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Blades.ts[22m
+[2m16:14:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:14:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:14:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:14:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795547661237:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795547661237:51:17)
+[2m16:17:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m16:17:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/main.ts[22m
+[2m16:17:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/debug/DebugTools.ts[22m
+[2m16:17:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Palettes.ts[22m
+[2m16:17:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:17:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:17:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:17:09[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795547824783:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795547824783:52:17)
+[2m16:20:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Blades.ts[22m
+[2m16:20:19[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:20:19[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:20:19[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:20:19[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795548015737:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795548015737:52:17)
+[2m16:20:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Tree.ts[22m
+[2m16:20:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:20:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:20:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:20:28[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795548024461:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795548024461:52:17)
+[2m16:20:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Tree.ts[22m
+[2m16:20:37[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:20:37[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:20:37[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:20:37[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795548032225:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795548032225:52:17)
+[2m16:21:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/Tree.ts[22m
+[2m16:21:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m16:21:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m16:22:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:22:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:22:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:22:08[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795548116646:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795548116646:52:17)
+[2m16:22:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m16:22:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/config/Palettes.ts[22m
+[2m16:22:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:22:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:22:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:22:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795548166074:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795548165957:52:17)
+[2m16:22:56[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:22:56[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:22:56[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:22:56[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795548166074:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795548166074:52:17)
+[2m16:23:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m16:23:39[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:23:39[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:23:39[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:23:39[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795548216335:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795548216335:52:17)
+[2m16:23:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/environment/ScenePainter.ts[22m
+[2m16:23:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:23:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:23:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:23:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795548225230:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795548225230:52:17)
+[2m16:24:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/particles/ParticleSystem.ts[22m
+[2m16:24:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m16:24:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:24:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:24:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:24:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795548286041:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795548286041:52:17)
+[2m16:26:20[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/engine/Engine.ts[22m
+[2m16:26:26[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:26:26[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not create a WebGL context, VENDOR = 0xffff, DEVICE = 0xffff, GL_VENDOR = Disabled, GL_RENDERER = Disabled, Sandboxed = yes, Optimus = no, AMD switchable = no, Reset notification strategy = 0x0000, ErrorMessage = BindToCurrentSequence failed: .
+[2m16:26:27[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mTHREE.WebGLRenderer: THREE.WebGLRenderer: Error creating WebGL context.
+[2m16:26:27[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: THREE.WebGLRenderer: Error creating WebGL context.
+    at new WebGLRenderer (http://localhost:5199/node_modules/.vite/deps/three.js?v=2b182832:51484:17)
+    at new Engine (http://localhost:5199/src/engine/Engine.ts?t=1795548380099:159:19)
+    at boot (http://localhost:5199/src/main.ts?t=1795548380099:52:17)
+[31mfile watcher error: EBUSY: resource busy or locked, watch 'C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\captures\v3\crimsonNight-1080p.png'[39m
+[2m16:31:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/WhereWindsMeet_EchoesOfTheWind/index.html[22m
+[2m16:31:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/WhereWindsMeet_EchoesOfTheWind/index.html[22m
+[31mfile watcher error: EBUSY: resource busy or locked, watch 'C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\captures\v3\crimsonNight-4k.png'[39m
