@@ -3,6 +3,9 @@ import { GlyphAtlas, CHARSETS } from '../ascii/GlyphAtlas';
 import { AsciiLayer, AsciiPass, AsciiParams } from '../ascii/AsciiPass';
 import { FigureRenderer, FigureParams } from '../character/FigureRenderer';
 import { Scarf } from '../character/Scarf';
+import { SpriteFigure, SpriteSource } from '../character/SpriteFigure';
+import { WARRIOR_ATLAS_A, WARRIOR_ATLAS_B, WARRIOR_ATLAS_SIZE, WARRIOR_LAYERS } from '../character/sprite/warriorData';
+import { WARRIOR_SCARF } from '../character/sprite/warriorPose';
 import { STANDING_REGIONS, STANDING_SCARF } from '../character/StandingFigure';
 import { WindField } from '../physics/WindField';
 import { BladeField } from '../environment/Blades';
@@ -28,9 +31,9 @@ export const QUALITY: Record<Quality, { sceneMin: number; sceneMax: number; cell
  * The figure's centre is figure-unit x = 500; the ground line is at figure-unit y = 940.
  */
 const SCENE_ANCHOR: Record<string, { x: number; y: number }> = {
-  crimsonNight: { x: 0.30, y: 0.035 },
-  midnightWuxia: { x: 0.30, y: 0.035 },
-  bloodMoon: { x: 0.30, y: 0.035 },
+  crimsonNight: { x: 0.262, y: -0.027 },
+  midnightWuxia: { x: 0.262, y: -0.027 },
+  bloodMoon: { x: 0.262, y: -0.027 },
 };
 
 /** Parallax depth of every layer (0 = anchored to the figure; negative = far, positive = near). */
@@ -51,6 +54,24 @@ export interface EngineHooks {
   key?: number;
   rim?: number;
   ambient?: number;
+  /** debug: 'old' = the V3 SDF figure, anything else = the layered sprite (default) */
+  fig?: string;
+  /** debug: exposure / black cut of the figure layer */
+  figGain?: number;
+  figBlack?: number;
+  figDim?: number;
+  /** hero window: character-cell shrink factor for the protagonist (1 = same density as the scene, default 1.6) */
+  heroK?: number;
+  /** negative space around the protagonist (0..1, default 0.4) */
+  clear?: number;
+  /** hybrid strength for the sprite's procedural folds (default 0.8) */
+  proc?: number;
+  /** debug: comma-separated sprite layer names to keep */
+  sprite?: string;
+  /** dev only: replacement sprite data (alternative experiments) */
+  spriteSource?: SpriteSource;
+  /** dev only: replacement scarf pose */
+  scarfPose?: import('../character/Scarf').ScarfPose;
 }
 
 /**
@@ -60,14 +81,20 @@ export interface EngineHooks {
 export class Engine {
   readonly renderer: THREE.WebGLRenderer;
   readonly wind = new WindField();
-  readonly figure = new FigureRenderer(STANDING_REGIONS);
+  readonly figure: FigureRenderer | null;
+  readonly sprite: SpriteFigure | null;
   readonly scarf: Scarf;
   readonly painter = new ScenePainter();
   readonly tree = new TreeLayer(7);
   readonly grassFront = new BladeField('front', 11);
   readonly grassBack = new BladeField('back', 11);
   readonly particles = new ParticleSystem();
+  /** back pass: backdrop, tree, back grass (also defines the scene's character grid) */
   readonly ascii: AsciiPass;
+  /** hero pass: the protagonist and the sash, rendered on a finer character grid inside a window around the figure */
+  readonly hero: AsciiPass;
+  /** front pass: front grass and particles, drawn over the hero */
+  readonly front: AsciiPass;
   readonly params: AsciiParams;
   readonly fp: FigureParams;
   readonly layers: Record<'bg' | 'tree' | 'backGrass' | 'figure' | 'scarf' | 'frontGrass' | 'particles', AsciiLayer>;
@@ -88,6 +115,10 @@ export class Engine {
   private figureAccum = 0;
   private layerAccum = { bg: 0, grass: 0, particles: 0 };
   private figureDirty = true;
+  private W = 2;
+  private H = 2;
+  private heroKey = '';
+  private heroRect = { x: 0, y: 0, w: 1, h: 1, ox: 0, oy: 0, X0: 0, Y0: 0, sc: 1 };
   private rowsOverride: number | null = null;
   private forceAll = true;
   private sceneScale = 0.75;
@@ -102,6 +133,14 @@ export class Engine {
 
   constructor(readonly canvas: HTMLCanvasElement, settings: Settings = DEFAULTS, hooks: EngineHooks = {}) {
     this.hooks = hooks;
+    const legacy = hooks.fig === 'old';
+    this.figure = legacy ? new FigureRenderer(STANDING_REGIONS) : null;
+    this.sprite = legacy ? null : new SpriteFigure(hooks.spriteSource ?? { atlasA: WARRIOR_ATLAS_A, atlasB: WARRIOR_ATLAS_B, size: WARRIOR_ATLAS_SIZE, layers: WARRIOR_LAYERS });
+    if (this.sprite) {
+      this.sprite.onReady = () => { this.figureDirty = true; };
+      if (hooks.sprite) this.sprite.only(hooks.sprite.split(','));
+      this.sprite.proc = hooks.proc ?? 0.8;
+    }
     this.settings = merge(DEFAULTS, settings as unknown as Record<string, unknown>);
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false, powerPreference: 'high-performance' });
     this.renderer.autoClear = false;
@@ -128,6 +167,9 @@ export class Engine {
     L.bg.black = 0.13;
     L.bg.gain = 1.7;
     L.scarf.occludes = true;
+    L.figure.gain = hooks.figGain ?? 1.8;
+    L.figure.black = hooks.figBlack ?? 0.07;
+    L.figure.dim = hooks.figDim ?? 0.4;
     this.params = {
       rows: 160,
       aspect: 0.52,
@@ -145,8 +187,10 @@ export class Engine {
     // colours are authored in sRGB; the ramps are written to the screen without conversion
     for (const c of [this.params.redShadow, this.params.redMid, this.params.redLight, this.params.redHot]) c.convertLinearToSRGB();
 
-    this.ascii = new AsciiPass(this.renderer, this.atlas, this.params, [L.bg, L.tree, L.backGrass, L.figure, L.scarf, L.frontGrass, L.particles]);
-    this.scarf = new Scarf({ base: new THREE.Color(this.settings.scarfColor).convertSRGBToLinear(), pose: STANDING_SCARF });
+    this.ascii = new AsciiPass(this.renderer, this.atlas, this.params, [L.bg, L.tree, L.backGrass]);
+    this.hero = new AsciiPass(this.renderer, this.atlas, this.params, [L.figure, L.scarf]);
+    this.front = new AsciiPass(this.renderer, this.atlas, this.params, [L.frontGrass, L.particles]);
+    this.scarf = new Scarf({ base: new THREE.Color(this.settings.scarfColor).convertSRGBToLinear(), pose: legacy ? STANDING_SCARF : (hooks.scarfPose ?? WARRIOR_SCARF) });
     this.fp = {
       light: new THREE.Vector3(-0.55, -0.6, 0.62),
       key: 1.2,
@@ -193,6 +237,8 @@ export class Engine {
       const old = this.atlas;
       this.atlas = this.buildAtlas(s.charset);
       this.ascii.setAtlas(this.atlas);
+      this.hero.setAtlas(this.atlas);
+      this.front.setAtlas(this.atlas);
       old.atlasTexture.dispose();
       old.vectorTexture.dispose();
     }
@@ -288,7 +334,11 @@ export class Engine {
     const h = Math.max(2, Math.floor(window.innerHeight * dpr));
     this.renderer.setPixelRatio(1);
     this.renderer.setSize(w, h, false);
+    this.W = w;
+    this.H = h;
     this.ascii.resize(w, h, this.sceneScale);
+    this.front.resize(w, h, this.sceneScale);
+    this.heroKey = '';
     this.figureDirty = true;
     this.forceAll = true;
   }
@@ -396,22 +446,29 @@ export class Engine {
       return { x: t.width * (0.5 + A.x + s.posX) - 500 * sc + par, y: (t.height - 1000 * sc) / 2 + (A.y + s.posY) * t.height, scale: sc };
     };
 
+    // hero window: a rectangle around the figure whose character grid is finer than the scene's
+    const screenXf = xfOf({ width: this.W, height: this.H } as THREE.WebGLRenderTarget, 'figure');
+    this.layoutHero(screenXf);
+    this.painter.setFigure((screenXf.x + 430 * screenXf.scale) / this.H, (screenXf.y + 560 * screenXf.scale) / this.H, 380 * screenXf.scale / this.H, 470 * screenXf.scale / this.H, this.hooks.clear ?? 0.4);
+    const hr = this.heroRect;
+    const heroXf = { x: (screenXf.x - hr.X0) * hr.sc, y: (screenXf.y - hr.Y0) * hr.sc, scale: screenXf.scale * hr.sc };
     const rt = L.figure.sceneRT;
-    const xf = xfOf(rt, 'figure');
+    const xf = heroXf;
     // the figure only sways/breathes slowly: re-render it at a reduced rate and reuse the cached target otherwise
     const figureHz = this.hooks.figureHz ?? Math.min(QUALITY[s.quality].figureHz, s.powerSaving ? 15 : 99);
     this.figureAccum += rawDt;
     if (this.figureDirty || this.figureAccum >= 1 / figureHz) {
       this.figureAccum = 0;
       this.figureDirty = false;
-      this.figure.render(renderer, rt, xf, time, this.fp, this.wind.envelope, this.hooks.only ?? 7, Math.sin(time * 1.15));
+      if (this.figure) this.figure.render(renderer, rt, xf, time, this.fp, this.wind.envelope, this.hooks.only ?? 7, Math.sin(time * 1.15));
+      else this.sprite!.render(renderer, rt, xf, time, this.fp, this.wind.envelope, 7, Math.sin(time * 1.15), this.wind.gust);
       L.figure.needsUpdate = true;
     }
     probe?.('figure');
 
     // scarf (physics in figure units, same world transform as the figure)
     this.scarf.update(dt, this.wind, time, 1, 1);
-    this.scarf.fitCamera(L.scarf.sceneRT.width, L.scarf.sceneRT.height, xfOf(L.scarf.sceneRT, 'scarf'));
+    this.scarf.fitCamera(L.scarf.sceneRT.width, L.scarf.sceneRT.height, heroXf);
     renderer.setRenderTarget(L.scarf.sceneRT);
     renderer.setClearColor(0x000000, 0);
     renderer.clear();
@@ -465,9 +522,43 @@ export class Engine {
     probe?.('env');
 
     if (this.hooks.raw) this.blit(this.rawLayer().sceneRT.texture);
-    else this.ascii.render(null);
+    else {
+      this.ascii.render(null);
+      this.hero.render(null, hr);
+      this.front.render(null, { x: 0, y: 0, w: this.W, h: this.H, ox: 0, oy: 0 });
+    }
     probe?.('ascii');
     this.afterRender?.();
+  }
+
+  /** (re)allocates the hero grid when the window changed; the grid is anchored to a fixed cell lattice so glyphs never slide */
+  private layoutHero(sx: { x: number; y: number; scale: number }) {
+    const W = this.W, H = this.H;
+    const K = Math.max(1, this.hooks.heroK ?? 1.6);
+    const cw = W / this.ascii.cols / K;
+    const ch = H / this.ascii.rows / K;
+    const scr = sx.scale;
+    const U0 = 110, U1 = 1010, V0 = 150, V1 = 985;     // figure-unit window: body, hat, cloak, sash and the tails in the wind
+    const gx0 = Math.floor((sx.x + U0 * scr) / cw);
+    const gy0 = Math.floor((sx.y + V0 * scr) / ch);
+    const cols = Math.max(4, Math.ceil((sx.x + U1 * scr) / cw) - gx0);
+    const rows = Math.max(4, Math.ceil((sx.y + V1 * scr) / ch) - gy0);
+    const key = `${gx0},${gy0},${cols},${rows},${cw.toFixed(3)},${ch.toFixed(3)}`;
+    const r = this.heroRect;
+    if (key !== this.heroKey) {
+      const sc = Math.min(2.5, Math.max(0.5, 6 / ch));   // about six scene texels per character row
+      const X0 = gx0 * cw, Y0 = gy0 * ch;
+      this.hero.resizeGrid(cols, rows, cols * cw * sc, rows * ch * sc, cw, ch);
+      const bottom = H - Y0 - rows * ch;
+      Object.assign(r, { X0, Y0, sc, ox: X0, oy: bottom, x: Math.floor(X0), y: Math.floor(bottom), w: Math.ceil(cols * cw) + 2, h: Math.ceil(rows * ch) + 2 });
+      this.heroKey = key;
+      this.figureDirty = true;
+    }
+  }
+
+  /** every layer of every pass (diagnostics) */
+  get allLayers(): AsciiLayer[] {
+    return [...this.ascii.layers, ...this.hero.layers, ...this.front.layers];
   }
 
   /* -------------------------------------------------------------------------------- debug helpers */
@@ -517,7 +608,10 @@ export class Engine {
   dispose() {
     this.stop();
     this.ascii.dispose();
-    this.figure.dispose?.();
+    this.hero.dispose();
+    this.front.dispose();
+    this.figure?.dispose?.();
+    this.sprite?.dispose();
     this.scarf.dispose();
     this.particles.dispose();
     this.painter.dispose();

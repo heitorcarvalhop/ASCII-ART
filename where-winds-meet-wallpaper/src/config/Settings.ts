@@ -120,7 +120,7 @@ export const DEFAULTS: Settings = {
   mountains: 1.0,
   architecture: 1.0,
   moon: 1.0,
-  scale: 0.58,
+  scale: 0.95,
   posX: 0,
   posY: 0,
   mouseInteraction: false,

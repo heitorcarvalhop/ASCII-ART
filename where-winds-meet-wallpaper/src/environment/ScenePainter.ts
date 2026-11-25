@@ -28,6 +28,8 @@ uniform float uFog, uMoonOn, uMount, uField, uBright;
 uniform vec3 uSkyTop, uSkyLow, uMountain, uRock, uFogCol, uSilver, uHalo, uMoonDeep, uMoonMid, uMoonHi, uWater, uFieldBase, uFieldHi;
 uniform vec3 uMoon;      // x (fraction of aspect), y, radius
 uniform float uHaloGain;
+uniform vec4 uFig;       // protagonist ellipse in q units: centre.xy, radius.xy
+uniform float uClear;    // 0..1 negative space: fewer glyphs in the haze right around the silhouette
 
 float hash21(vec2 p){ p = fract(p*vec2(123.34, 456.21)); p += dot(p, p+45.32); return fract(p.x*p.y); }
 float vnoise(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f);
@@ -113,12 +115,12 @@ void main(){
   }
   // cloud strips crossing the moon and the sky near it
   {
-    float band1 = exp(-pow((q.y - (mc.y - R*0.30 + 0.015*sin(q.x*3.0 + t*0.03)))/0.026, 2.0));
-    float band2 = exp(-pow((q.y - (mc.y + R*0.46))/0.040, 2.0));
-    float cn = fbm(vec2(q.x*2.6 - t*0.012*(0.6+uWind), q.y*9.0 + 4.0));
+    float band1 = exp(-pow((q.y - (mc.y - R*0.30 + 0.022*sin(q.x*2.3 + t*0.03) + 0.05*(q.x - mc.x)))/0.034, 2.0));
+    float band2 = exp(-pow((q.y - (mc.y + R*0.46 - 0.04*(q.x - mc.x)))/0.052, 2.0));
+    float cn = fbm(vec2(q.x*3.6 - t*0.012*(0.6+uWind) + q.y*2.2, q.y*5.2 + q.x*0.9 + 4.0));
     float cl = smoothstep(0.40, 0.72, cn) * clamp(band1*1.1 + band2*0.95, 0.0, 1.0);
     vec3 cloudCol = uSkyLow * 0.9 + uHalo * 0.025;
-    col = mix(col, cloudCol, cl * 0.92);
+    col = mix(col, cloudCol, cl * 0.82);
   }
 
   // ---- back-light haze behind the swordsman: the cold mist that makes the dark silhouette readable
@@ -213,6 +215,12 @@ void main(){
     col = mix(col, fc, clamp(acc * uFog, 0.0, 0.55));
   }
 
+  // negative space around the protagonist: the mist thins out so the silhouette breathes (the moon disk is left alone)
+  {
+    vec2 fq = (q - uFig.xy) / uFig.zw;
+    col *= 1.0 - uClear * exp(-dot(fq, fq) * 1.5) * (1.0 - disk);
+  }
+
   col *= uBright;
   col = pow(max(col, vec3(0.0)), vec3(0.72));   // pre-compensates the glyph pass gamma so the darks keep their separation
   float vig = smoothstep(1.30, 0.30, length((vec2(q.x/uAspect, q.y) - vec2(0.5, 0.48)) * vec2(1.20, 1.30)));
@@ -258,6 +266,8 @@ export class ScenePainter {
         uBright: { value: 1 },
         uMoon: { value: new THREE.Vector3(0.55, 0.385, 0.3) },
         uHaloGain: { value: 1 },
+        uFig: { value: new THREE.Vector4(10, 10, 1, 1) },
+        uClear: { value: 0.35 },
         uSkyTop: v3(), uSkyLow: v3(), uMountain: v3(), uRock: v3(), uFogCol: v3(), uSilver: v3(), uHalo: v3(),
         uMoonDeep: v3(), uMoonMid: v3(), uMoonHi: v3(), uWater: v3(), uFieldBase: v3(), uFieldHi: v3(),
       },
@@ -281,6 +291,12 @@ export class ScenePainter {
     u.uMount.value = s.mountains;
     u.uField.value = s.field;
     u.uBright.value = s.bright;
+  }
+
+  /** protagonist ellipse (q units = px / height) for the negative-space falloff; `strength` 0 disables it */
+  setFigure(cx: number, cy: number, rx: number, ry: number, strength: number) {
+    this.mat.uniforms.uFig.value.set(cx, cy, rx, ry);
+    this.mat.uniforms.uClear.value = strength;
   }
 
   render(renderer: THREE.WebGLRenderer, target: THREE.WebGLRenderTarget, time: number, wind: number) {

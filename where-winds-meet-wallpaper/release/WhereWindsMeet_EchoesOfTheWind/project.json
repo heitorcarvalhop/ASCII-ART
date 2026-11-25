@@ -306,7 +306,7 @@
         "order": 22,
         "text": "Figure scale",
         "type": "slider",
-        "value": 0.58,
+        "value": 0.95,
         "min": 0.25,
         "max": 1.6,
         "step": 0.01,

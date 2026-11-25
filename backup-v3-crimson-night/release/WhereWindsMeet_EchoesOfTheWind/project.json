@@ -1,0 +1,353 @@
+{
+  "file": "index.html",
+  "title": "Where Winds Meet - Echoes of the Wind",
+  "type": "web",
+  "description": "A procedural ASCII-art wallpaper: a Wuxia swordsman in a conical hat before a giant sun, a red maple and a red field, drawn entirely by code. Original fan work; no assets from the game are used.",
+  "preview": "preview.jpg",
+  "tags": [
+    "Fantasy",
+    "Game",
+    "Relaxing"
+  ],
+  "contentrating": "Everyone",
+  "general": {
+    "properties": {
+      "preset": {
+        "order": 0,
+        "text": "Preset",
+        "type": "combo",
+        "value": "original",
+        "options": [
+          {
+            "label": "Crimson Night",
+            "value": "original"
+          },
+          {
+            "label": "Midnight Wuxia",
+            "value": "midnight-wuxia"
+          },
+          {
+            "label": "Blood Moon",
+            "value": "blood-moon"
+          },
+          {
+            "label": "Crimson Wind",
+            "value": "crimson-wind"
+          },
+          {
+            "label": "Silent Warrior",
+            "value": "silent-warrior"
+          }
+        ]
+      },
+      "fpsLimit": {
+        "order": 1,
+        "text": "FPS limit (0 = display rate)",
+        "type": "combo",
+        "value": "60",
+        "options": [
+          {
+            "label": "Display rate",
+            "value": "0"
+          },
+          {
+            "label": "24",
+            "value": "24"
+          },
+          {
+            "label": "30",
+            "value": "30"
+          },
+          {
+            "label": "60",
+            "value": "60"
+          },
+          {
+            "label": "90",
+            "value": "90"
+          },
+          {
+            "label": "120",
+            "value": "120"
+          },
+          {
+            "label": "144",
+            "value": "144"
+          }
+        ]
+      },
+      "quality": {
+        "order": 2,
+        "text": "Quality",
+        "type": "combo",
+        "value": "high",
+        "options": [
+          {
+            "label": "Low",
+            "value": "low"
+          },
+          {
+            "label": "Medium",
+            "value": "medium"
+          },
+          {
+            "label": "High",
+            "value": "high"
+          },
+          {
+            "label": "Ultra",
+            "value": "ultra"
+          }
+        ]
+      },
+      "powerSaving": {
+        "order": 3,
+        "text": "Power saving",
+        "type": "bool",
+        "value": false
+      },
+      "charSize": {
+        "order": 4,
+        "text": "Character size (px, smaller = denser)",
+        "type": "slider",
+        "value": 6.6,
+        "min": 4,
+        "max": 14,
+        "step": 0.1,
+        "editable": true
+      },
+      "charset": {
+        "order": 5,
+        "text": "Character set",
+        "type": "combo",
+        "value": "detailed",
+        "options": [
+          {
+            "label": "Detailed (all ASCII)",
+            "value": "detailed"
+          },
+          {
+            "label": "Classic ramp",
+            "value": "classic"
+          },
+          {
+            "label": "Minimal",
+            "value": "minimal"
+          }
+        ]
+      },
+      "brightness": {
+        "order": 6,
+        "text": "Brightness",
+        "type": "slider",
+        "value": 1.1,
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.01,
+        "editable": true
+      },
+      "contrast": {
+        "order": 7,
+        "text": "Contrast",
+        "type": "slider",
+        "value": 1.8,
+        "min": 0.8,
+        "max": 3.5,
+        "step": 0.05,
+        "editable": true
+      },
+      "redIntensity": {
+        "order": 8,
+        "text": "Crimson intensity",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 1.5,
+        "step": 0.01,
+        "editable": true
+      },
+      "scarfColor": {
+        "order": 9,
+        "text": "Scarf colour",
+        "type": "color",
+        "value": "0.7686 0.1176 0.1725"
+      },
+      "lightIntensity": {
+        "order": 10,
+        "text": "Light intensity",
+        "type": "slider",
+        "value": 1,
+        "min": 0.4,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "shadowIntensity": {
+        "order": 11,
+        "text": "Shadow intensity",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 1.5,
+        "step": 0.01,
+        "editable": true
+      },
+      "windStrength": {
+        "order": 12,
+        "text": "Wind strength",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "gustStrength": {
+        "order": 13,
+        "text": "Gust strength",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "animSpeed": {
+        "order": 14,
+        "text": "Animation speed",
+        "type": "slider",
+        "value": 1,
+        "min": 0.1,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "scene": {
+        "order": 15,
+        "text": "Colour direction",
+        "type": "combo",
+        "value": "crimsonNight",
+        "options": [
+          {
+            "label": "Crimson Night",
+            "value": "crimsonNight"
+          },
+          {
+            "label": "Midnight Wuxia",
+            "value": "midnightWuxia"
+          },
+          {
+            "label": "Blood Moon",
+            "value": "bloodMoon"
+          }
+        ]
+      },
+      "particles": {
+        "order": 16,
+        "text": "Leaves & particles",
+        "type": "slider",
+        "value": 0.5,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "editable": true
+      },
+      "fog": {
+        "order": 17,
+        "text": "Ground fog",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 2.5,
+        "step": 0.01,
+        "editable": true
+      },
+      "vegetation": {
+        "order": 18,
+        "text": "Grass & red field",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 1.5,
+        "step": 0.01,
+        "editable": true
+      },
+      "mountains": {
+        "order": 19,
+        "text": "Mountains",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 3,
+        "step": 0.01,
+        "editable": true
+      },
+      "architecture": {
+        "order": 20,
+        "text": "Red tree",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 3,
+        "step": 0.01,
+        "editable": true
+      },
+      "moon": {
+        "order": 21,
+        "text": "Moon",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "scale": {
+        "order": 22,
+        "text": "Figure scale",
+        "type": "slider",
+        "value": 0.58,
+        "min": 0.25,
+        "max": 1.6,
+        "step": 0.01,
+        "editable": true
+      },
+      "posX": {
+        "order": 23,
+        "text": "Horizontal offset",
+        "type": "slider",
+        "value": 0,
+        "min": -0.5,
+        "max": 0.5,
+        "step": 0.005,
+        "editable": true
+      },
+      "posY": {
+        "order": 24,
+        "text": "Vertical offset",
+        "type": "slider",
+        "value": 0,
+        "min": -0.5,
+        "max": 0.5,
+        "step": 0.005,
+        "editable": true
+      },
+      "mouseInteraction": {
+        "order": 25,
+        "text": "Mouse stirs the wind",
+        "type": "bool",
+        "value": false
+      },
+      "parallax": {
+        "order": 26,
+        "text": "Mouse parallax",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "editable": true
+      }
+    }
+  }
+}

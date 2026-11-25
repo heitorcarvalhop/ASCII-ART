@@ -32,7 +32,7 @@ export function glyphStats(engine: Engine): LayerGlyphStats[] {
   const chars = engine.glyphChars();
   const r = engine.renderer;
   const res: LayerGlyphStats[] = [];
-  const layers = engine.ascii.layers;
+  const layers = engine.allLayers;
   for (const l of layers) {
     if (!l.enabled) continue;
     const rt = l.cellRT[1 - l.cur];

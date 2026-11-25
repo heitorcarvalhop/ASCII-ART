@@ -57,7 +57,7 @@ uniform int uRampCount;
 uniform float uRampTop, uRampStep;
 uniform int uCount;
 uniform vec2 uGrid;
-uniform float uGain, uBlack;
+uniform float uGain, uBlack, uDim;
 uniform float uBrightness, uContrast, uGamma, uStability, uRedIntensity, uHasPrev, uOcclude, uMaxMean, uDither, uAniso;
 uniform vec3 uRed0, uRed1, uRed2, uRed3;
 uniform vec3 uN0, uN1, uN2, uN3, uN4, uG0, uG1, uG2, uG3;
@@ -167,6 +167,7 @@ void main(){
   // colour brightness follows the luminance of the covered part of the cell
   float lumCov = clamp(lumOf(avgS) * uBrightness, 0.0, 1.0);
   float gain = clamp(pow(lumCov, 0.62) * 1.28, 0.0, 1.0);
+  gain *= mix(uDim, 1.0, smoothstep(0.25, 0.75, lumCov));   // dark material stays dark grey, only lit parts reach the bright ramp
   float mx = max(max(avgS.r, avgS.g), avgS.b);
   float mn = min(min(avgS.r, avgS.g), avgS.b);
   float sat = mx > 0.02 ? (mx - mn) / mx : 0.0;
@@ -231,13 +232,17 @@ uniform vec2 uCellPx;
 uniform vec2 uGridSize;
 uniform vec2 uAtlasGrid;
 uniform float uBoost;
+uniform float uOverlay;      // 1: only cells that hold ink are drawn (they replace what is underneath), the rest is left untouched
+uniform vec2 uOrigin;        // overlay grid origin in screen pixels (bottom-left based)
 
 void main(){
-  vec2 p = gl_FragCoord.xy;
+  vec2 p = gl_FragCoord.xy - uOrigin;
   vec2 cf = p / uCellPx;
+  if (uOverlay > 0.5 && (cf.x < 0.0 || cf.y < 0.0 || cf.x >= uGridSize.x || cf.y >= uGridSize.y)) discard;
   ivec2 cell = ivec2(clamp(floor(cf), vec2(0.0), uGridSize - 1.0));
   vec2 local = cf - vec2(cell);
   vec4 info = texelFetch(uCells, cell, 0);
+  if (uOverlay > 0.5 && info.a <= 0.0) discard;
   int idx = int(floor(info.a));
   float ax = float(idx % int(uAtlasGrid.x));
   float ay = float(idx / int(uAtlasGrid.x));
@@ -262,6 +267,8 @@ export class AsciiLayer {
   gain = 1;
   /** sRGB luminance below which a cell stays empty (true black, with a stippled edge) */
   black = 0.012;
+  /** glyph-colour brightness of the darker tones (1 = unchanged; < 1 keeps dark cloth dark instead of mid grey) */
+  dim = 1;
   /** minimum cell coverage for this layer's glyph to win the cell */
   threshold: number;
   /** scene render-target resolution multiplier relative to the global scene scale (atmospheric layers can be cheaper) */
@@ -345,6 +352,7 @@ export class AsciiPass {
         uOcclude: { value: 0 },
         uGain: { value: 1 },
         uBlack: { value: 0.012 },
+        uDim: { value: 1 },
         uMaxMean: { value: atlas.maxMean },
         uDither: { value: 0.0 },
         uAniso: { value: 3.0 },
@@ -386,6 +394,8 @@ export class AsciiPass {
         uGridSize: { value: new THREE.Vector2(1, 1) },
         uAtlasGrid: { value: new THREE.Vector2(atlas.atlasCols, atlas.atlasRows) },
         uBoost: { value: 1 },
+        uOverlay: { value: 0 },
+        uOrigin: { value: new THREE.Vector2(0, 0) },
       },
     });
     this.quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), this.cellMat);
@@ -415,6 +425,30 @@ export class AsciiPass {
     this.displayMat.uniforms.uCellPx.value.set(width / cols, height / rows);
   }
 
+  /**
+   * Overlay passes (the hero window) use an explicit character grid: `cols` x `rows` cells whose scene targets are
+   * `sceneW` x `sceneH` texels. `cellW/cellH` are the cell size on screen in pixels.
+   */
+  resizeGrid(cols: number, rows: number, sceneW: number, sceneH: number, cellW: number, cellH: number) {
+    this.cols = cols;
+    this.rows = rows;
+    this.finalRT.setSize(cols, rows);
+    for (const l of this.layers) {
+      l.sceneRT.setSize(Math.max(2, Math.round(sceneW * l.scale)), Math.max(2, Math.round(sceneH * l.scale)));
+      l.cellRT[0].setSize(cols, rows);
+      l.cellRT[1].setSize(cols, rows);
+      l.hasHistory = false;
+    }
+    this.cellMat.uniforms.uGrid.value.set(cols, rows);
+    this.displayMat.uniforms.uGridSize.value.set(cols, rows);
+    this.displayMat.uniforms.uCellPx.value.set(cellW, cellH);
+  }
+
+  /** forget the glyph history (the grid moved) */
+  resetHistory() {
+    for (const l of this.layers) l.hasHistory = false;
+  }
+
   /** Swaps the glyph atlas (charset change). The caller owns disposal of the previous atlas. */
   setAtlas(atlas: GlyphAtlas) {
     this.atlas = atlas;
@@ -435,7 +469,7 @@ export class AsciiPass {
   }
 
   /** Converts every enabled layer to glyph cells, composites by depth and draws to the screen. */
-  render(target: THREE.WebGLRenderTarget | null = null) {
+  render(target: THREE.WebGLRenderTarget | null = null, overlay?: { x: number; y: number; w: number; h: number; ox: number; oy: number }) {
     const p = this.params;
     const u = this.cellMat.uniforms;
     u.uBrightness.value = p.brightness;
@@ -470,6 +504,7 @@ export class AsciiPass {
         u.uOcclude.value = l.occludes ? 1 : 0;
         u.uGain.value = l.gain;
         u.uBlack.value = l.black;
+        u.uDim.value = l.dim;
         this.renderer.setRenderTarget(next);
         this.renderer.render(this.quadScene, this.quadCam);
         l.cur = 1 - l.cur;
@@ -489,7 +524,20 @@ export class AsciiPass {
     this.displayMat.uniforms.uBoost.value = p.boost;
     this.quad.material = this.displayMat;
     this.renderer.setRenderTarget(target);
-    this.renderer.render(this.quadScene, this.quadCam);
+    const du = this.displayMat.uniforms;
+    if (overlay) {
+      // draw only inside the overlay window; (ox, oy) is the grid origin in pixels (bottom-left based, fractional)
+      du.uOverlay.value = 1;
+      (du.uOrigin.value as THREE.Vector2).set(overlay.ox, overlay.oy);
+      this.renderer.setViewport(overlay.x, overlay.y, overlay.w, overlay.h);
+      this.renderer.render(this.quadScene, this.quadCam);
+      const sz = this.renderer.getSize(new THREE.Vector2());
+      this.renderer.setViewport(0, 0, sz.x, sz.y);
+    } else {
+      du.uOverlay.value = 0;
+      (du.uOrigin.value as THREE.Vector2).set(0, 0);
+      this.renderer.render(this.quadScene, this.quadCam);
+    }
   }
 
   dispose() {

@@ -47,10 +47,31 @@ async function boot() {
     key: num('key'),
     rim: num('rim'),
     ambient: num('amb'),
+    fig: q.get('fig') ?? undefined,
+    figGain: num('fg'),
+    figBlack: num('fb'),
+    figDim: num('fd'),
+    heroK: num('hk'),
+    proc: num('proc'),
+    clear: num('clear'),
+    sprite: q.get('sprite') ?? undefined,
   };
 
+  // dev only: replacement sprite data for the alternative experiments (never reached in the packaged wallpaper)
+  const spriteSrc = import.meta.env.DEV ? q.get('spriteSrc') : null;
+  if (spriteSrc) {
+    const m = await import(/* @vite-ignore */ spriteSrc);
+    hooks.spriteSource = m.SOURCE;
+    hooks.scarfPose = m.POSE;
+  }
   const engine = new Engine(canvas, settings, hooks);
-  console.log(`[figure] ${engine.figure.regions.length} regions, SDF build ${engine.figure.buildMs.toFixed(0)} ms`);
+  if (engine.sprite && !engine.sprite.loaded) {
+    await new Promise<void>((res) => {
+      const prev = engine.sprite!.onReady;
+      engine.sprite!.onReady = () => { prev?.(); res(); };
+    });
+  }
+  console.log(engine.figure ? `[figure] ${engine.figure.regions.length} regions, SDF build ${engine.figure.buildMs.toFixed(0)} ms` : `[figure] layered sprite, ${engine.sprite!.layerNames.length} layers`);
 
   installWallpaperEngine(engine);
   installDevPanel(engine);

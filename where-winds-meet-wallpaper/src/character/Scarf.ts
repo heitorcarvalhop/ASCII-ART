@@ -80,6 +80,7 @@ export interface ScarfTail {
   colliderSkipRows: number;
   gravity: number;
   damping?: number;
+  responsiveness?: number;
   pinnedRows?: number;
   seed: number;
 }
