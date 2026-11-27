@@ -1,0 +1,103 @@
+[2m15:13:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v8.3.8[39m  [2mready in [0m[1m166[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5199[22m/[39m
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+
+- C:/Users/heitor.pereira/Documents/Heitor/ASCII ART/cyberpunk-neon-city-wallpaper-v4
+- C:/Users/heitor.pereira/Documents/Heitor/ASCII ART/where-winds-meet-wallpaper/node_modules/vite/dist/client
+
+Refer to docs https://vite.dev/config/server-options.html#server-fs-allow for configurations and more details.
+
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+[2m15:17:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/city/glsl.ts[22m
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+[2m15:18:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/city/stage.ts[22m
+[2m15:18:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/city/glsl.ts[22m
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+[2m15:18:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/city/glsl.ts[22m
+[2m15:18:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/city/stage.ts[22m
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+[2m15:19:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/Protagonist.ts[22m
+[2m15:20:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/sprite/heroData.ts[22m
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+[2m15:20:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/Protagonist.ts[22m
+[2m15:20:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/city/glsl.ts[22m
+[2m15:20:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/character/Protagonist.ts[22m
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+[2m15:21:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/city/glsl.ts[22m
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+[2m15:30:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/city/glsl.ts[22m
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.
+[2m15:31:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/NeonSolitudeV4_CyberpunkASCIICity/index.html[22m
+[31mfile watcher error: EBUSY: resource busy or locked, watch 'C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\cyberpunk-neon-city-wallpaper-v4\release\NeonSolitudeV4_CyberpunkASCIICity\assets\main-uWWjti3Y.js'[39m
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff2" is outside of Vite serving allow list.
+The request id "C:\Users\heitor.pereira\Documents\Heitor\ASCII ART\where-winds-meet-wallpaper\node_modules\@fontsource\cascadia-mono\files\cascadia-mono-latin-400-normal.woff" is outside of Vite serving allow list.

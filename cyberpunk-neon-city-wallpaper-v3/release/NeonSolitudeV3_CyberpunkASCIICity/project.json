@@ -1,0 +1,375 @@
+{
+  "file": "index.html",
+  "title": "Neon Solitude V3 - Cyberpunk ASCII City",
+  "type": "web",
+  "description": "A procedural ASCII-art wallpaper (V3): a lone hooded, gas-masked mercenary in a dark leather jacket leans on a rooftop rail above a neon, rain-slick Asian cyberpunk city. Three presets (Neon Dusk, Electric Alley, Sakura Circuit), drawn entirely by code with no image assets of the scene.",
+  "preview": "preview.jpg",
+  "tags": [
+    "Sci-Fi",
+    "Cyberpunk",
+    "Abstract"
+  ],
+  "contentrating": "Everyone",
+  "general": {
+    "properties": {
+      "preset": {
+        "order": 0,
+        "text": "Preset",
+        "type": "combo",
+        "value": "neon-dusk",
+        "options": [
+          {
+            "label": "Neon Dusk",
+            "value": "neon-dusk"
+          },
+          {
+            "label": "Electric Alley",
+            "value": "electric-alley"
+          },
+          {
+            "label": "Sakura Circuit",
+            "value": "sakura-circuit"
+          }
+        ]
+      },
+      "fpsLimit": {
+        "order": 1,
+        "text": "FPS limit (0 = display rate)",
+        "type": "combo",
+        "value": "60",
+        "options": [
+          {
+            "label": "Display rate",
+            "value": "0"
+          },
+          {
+            "label": "24",
+            "value": "24"
+          },
+          {
+            "label": "30",
+            "value": "30"
+          },
+          {
+            "label": "60",
+            "value": "60"
+          },
+          {
+            "label": "90",
+            "value": "90"
+          },
+          {
+            "label": "120",
+            "value": "120"
+          },
+          {
+            "label": "144",
+            "value": "144"
+          }
+        ]
+      },
+      "quality": {
+        "order": 2,
+        "text": "Quality",
+        "type": "combo",
+        "value": "high",
+        "options": [
+          {
+            "label": "Low",
+            "value": "low"
+          },
+          {
+            "label": "Medium",
+            "value": "medium"
+          },
+          {
+            "label": "High",
+            "value": "high"
+          },
+          {
+            "label": "Ultra",
+            "value": "ultra"
+          }
+        ]
+      },
+      "powerSaving": {
+        "order": 3,
+        "text": "Power saving",
+        "type": "bool",
+        "value": false
+      },
+      "charSize": {
+        "order": 4,
+        "text": "Character size (px, smaller = denser)",
+        "type": "slider",
+        "value": 6.6,
+        "min": 4,
+        "max": 14,
+        "step": 0.1,
+        "editable": true
+      },
+      "charset": {
+        "order": 5,
+        "text": "Character set",
+        "type": "combo",
+        "value": "detailed",
+        "options": [
+          {
+            "label": "Detailed (all ASCII)",
+            "value": "detailed"
+          },
+          {
+            "label": "Classic ramp",
+            "value": "classic"
+          },
+          {
+            "label": "Minimal",
+            "value": "minimal"
+          }
+        ]
+      },
+      "brightness": {
+        "order": 6,
+        "text": "Brightness",
+        "type": "slider",
+        "value": 1.3,
+        "min": 0.4,
+        "max": 1.8,
+        "step": 0.01,
+        "editable": true
+      },
+      "contrast": {
+        "order": 7,
+        "text": "Contrast",
+        "type": "slider",
+        "value": 1.5,
+        "min": 0.8,
+        "max": 3.5,
+        "step": 0.05,
+        "editable": true
+      },
+      "neon": {
+        "order": 8,
+        "text": "Neon intensity",
+        "type": "slider",
+        "value": 1,
+        "min": 0.3,
+        "max": 1.8,
+        "step": 0.01,
+        "editable": true
+      },
+      "saturation": {
+        "order": 9,
+        "text": "Colour saturation",
+        "type": "slider",
+        "value": 1,
+        "min": 0.5,
+        "max": 1.8,
+        "step": 0.01,
+        "editable": true
+      },
+      "lightIntensity": {
+        "order": 10,
+        "text": "Neon light on the protagonist",
+        "type": "slider",
+        "value": 1,
+        "min": 0.4,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "windStrength": {
+        "order": 11,
+        "text": "Wind (jacket, hair, steam)",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "animSpeed": {
+        "order": 12,
+        "text": "Animation speed",
+        "type": "slider",
+        "value": 1,
+        "min": 0.1,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "composition": {
+        "order": 13,
+        "text": "Composition",
+        "type": "combo",
+        "value": "balcony",
+        "options": [
+          {
+            "label": "Rooftop balcony",
+            "value": "balcony"
+          },
+          {
+            "label": "Neon alley",
+            "value": "alley"
+          },
+          {
+            "label": "Vertical city",
+            "value": "vertical"
+          }
+        ]
+      },
+      "palette": {
+        "order": 14,
+        "text": "Colour direction",
+        "type": "combo",
+        "value": "neonDusk",
+        "options": [
+          {
+            "label": "Neon Dusk",
+            "value": "neonDusk"
+          },
+          {
+            "label": "Electric Alley",
+            "value": "electricAlley"
+          },
+          {
+            "label": "Sakura Circuit",
+            "value": "sakuraCircuit"
+          }
+        ]
+      },
+      "rain": {
+        "order": 15,
+        "text": "Rain",
+        "type": "slider",
+        "value": 0.25,
+        "min": 0,
+        "max": 1.5,
+        "step": 0.01,
+        "editable": true
+      },
+      "steam": {
+        "order": 16,
+        "text": "Steam from vents",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "fog": {
+        "order": 17,
+        "text": "Urban fog",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "signs": {
+        "order": 18,
+        "text": "Neon signs",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 1.6,
+        "step": 0.01,
+        "editable": true
+      },
+      "windows": {
+        "order": 19,
+        "text": "Lit windows",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 1.6,
+        "step": 0.01,
+        "editable": true
+      },
+      "traffic": {
+        "order": 20,
+        "text": "Air traffic & trains",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 2,
+        "step": 0.01,
+        "editable": true
+      },
+      "reflections": {
+        "order": 21,
+        "text": "Wet reflections",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 1.5,
+        "step": 0.01,
+        "editable": true
+      },
+      "particles": {
+        "order": 22,
+        "text": "Airborne particles",
+        "type": "slider",
+        "value": 0.6,
+        "min": 0,
+        "max": 1.5,
+        "step": 0.01,
+        "editable": true
+      },
+      "character": {
+        "order": 23,
+        "text": "Show the protagonist",
+        "type": "bool",
+        "value": true
+      },
+      "scale": {
+        "order": 24,
+        "text": "Protagonist scale",
+        "type": "slider",
+        "value": 1,
+        "min": 0.3,
+        "max": 1.8,
+        "step": 0.01,
+        "editable": true
+      },
+      "posX": {
+        "order": 25,
+        "text": "Horizontal offset",
+        "type": "slider",
+        "value": 0,
+        "min": -0.5,
+        "max": 0.5,
+        "step": 0.005,
+        "editable": true
+      },
+      "posY": {
+        "order": 26,
+        "text": "Vertical offset",
+        "type": "slider",
+        "value": 0,
+        "min": -0.5,
+        "max": 0.5,
+        "step": 0.005,
+        "editable": true
+      },
+      "mouseInteraction": {
+        "order": 27,
+        "text": "Mouse stirs the wind",
+        "type": "bool",
+        "value": false
+      },
+      "parallax": {
+        "order": 28,
+        "text": "Mouse parallax",
+        "type": "slider",
+        "value": 0.3,
+        "min": 0,
+        "max": 1,
+        "step": 0.01,
+        "editable": true
+      }
+    }
+  }
+}

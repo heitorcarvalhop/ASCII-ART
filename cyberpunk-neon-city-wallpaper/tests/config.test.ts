@@ -1,0 +1,181 @@
+import { describe, it, expect } from 'vitest';
+import { DEFAULTS, SCHEMA, coerce, merge, weColorToHex, hexToWeColor, Settings } from '../src/config/Settings';
+import { PRESETS, applyPreset, findPreset } from '../src/config/Presets';
+import { PALETTES, PALETTE_IDS } from '../src/config/Palettes';
+import { COMPOSITIONS } from '../src/city/Compositions';
+import { HERO_ATLAS_SIZE, HERO_LAYERS } from '../src/character/sprite/heroData';
+import { resolveWeBatch } from '../src/integrations/WallpaperEngine';
+
+describe('settings schema', () => {
+  it('has unique keys and a default for every field', () => {
+    const keys = SCHEMA.map((f) => f.key);
+    expect(new Set(keys).size).toBe(keys.length);
+    for (const f of SCHEMA) expect(DEFAULTS).toHaveProperty(f.key);
+  });
+
+  it('every default is valid under its own schema (round-trips through coerce unchanged)', () => {
+    for (const f of SCHEMA) expect(coerce(f.key, DEFAULTS[f.key])).toBe(DEFAULTS[f.key]);
+  });
+
+  it('clamps numbers, converts enums/bools and rejects garbage', () => {
+    expect(coerce('windStrength', 99)).toBe(2);
+    expect(coerce('windStrength', -5)).toBe(0);
+    expect(coerce('windStrength', '1.25')).toBe(1.25);
+    expect(coerce('windStrength', 'abc')).toBeUndefined();
+    expect(coerce('windStrength', NaN)).toBeUndefined();
+    expect(coerce('fpsLimit', '30')).toBe(30);
+    expect(coerce('fpsLimit', '31')).toBeUndefined();
+    expect(coerce('quality', 'ultra')).toBe('ultra');
+    expect(coerce('quality', 'extreme')).toBeUndefined();
+    expect(coerce('powerSaving', 'true')).toBe(true);
+    expect(coerce('powerSaving', 0)).toBe(false);
+    expect(coerce('powerSaving', 'maybe')).toBeUndefined();
+    expect(coerce('composition', 'alley')).toBe('alley');
+    expect(coerce('composition', 'forest')).toBeUndefined();
+    expect(coerce('palette', 'sakuraCircuit')).toBe('sakuraCircuit');
+    expect(coerce('palette', 'beige')).toBeUndefined();
+  });
+
+  it('merge ignores unknown keys and invalid values', () => {
+    const s = merge(DEFAULTS, { fog: 0.5, nonsense: 1, quality: 'bad', charSize: 100 } as never);
+    expect(s.fog).toBe(0.5);
+    expect(s.quality).toBe(DEFAULTS.quality);
+    expect(s.charSize).toBe(14); // clamped to schema max
+    expect((s as unknown as Record<string, unknown>).nonsense).toBeUndefined();
+  });
+
+  it('converts Wallpaper Engine colours both ways', () => {
+    expect(weColorToHex('1 0 0')).toBe('#ff0000');
+    expect(weColorToHex('0.7686 0.1176 0.1725')).toBe('#c41e2c');
+    expect(weColorToHex('garbage')).toBeUndefined();
+    expect(weColorToHex('2 -1 0.5')).toBe('#ff0080'); // clamped
+    expect(weColorToHex(hexToWeColor('#c41e2c'))).toBe('#c41e2c');
+  });
+});
+
+describe('palettes and compositions', () => {
+  it('has the three studied compositions and three palettes', () => {
+    expect(Object.keys(COMPOSITIONS).sort()).toEqual(['alley', 'balcony', 'vertical']);
+    expect(PALETTE_IDS.sort()).toEqual(['electricAlley', 'neonDusk', 'sakuraCircuit']);
+  });
+
+  it('every composition has five city layers, a hero inside the frame and valid layer parameters', () => {
+    for (const c of Object.values(COMPOSITIONS)) {
+      expect(c.layers).toHaveLength(5);
+      expect(c.hero.x).toBeGreaterThan(0);
+      expect(c.hero.x).toBeLessThan(1);
+      expect(c.hero.y).toBeGreaterThan(0.4);
+      expect(c.hero.y).toBeLessThan(1);
+      expect(c.hero.h).toBeGreaterThan(0.2);
+      for (const l of c.layers) {
+        expect(l.hMax).toBeGreaterThanOrEqual(l.hMin);
+        expect(l.W).toBeGreaterThan(0);
+        expect(l.thr).toBeGreaterThan(0);
+        expect(l.haze).toBeGreaterThanOrEqual(0);
+        expect(l.haze).toBeLessThanOrEqual(1);
+      }
+      // far layers are hazier than near ones (atmospheric depth)
+      expect(c.layers[0].haze).toBeGreaterThan(c.layers[4].haze);
+      // far layers move less than near ones (parallax depth)
+      expect(c.layers[0].parallax).toBeLessThan(c.layers[4].parallax);
+    }
+  });
+
+  it('every palette defines five neon colours and the hero lights', () => {
+    for (const p of Object.values(PALETTES)) {
+      expect(p.neon).toHaveLength(5);
+      expect(p.keyL).toBeDefined();
+      expect(p.rimLight).toBeDefined();
+      expect(p.fill).toBeDefined();
+    }
+  });
+});
+
+describe('protagonist sprite data', () => {
+  it('lists the painted layers back to front, each inside the atlas', () => {
+    const names = HERO_LAYERS.map((l) => l.name);
+    expect(names.slice(0, 3)).toEqual(['pack', 'katana', 'jacket']);
+    expect(names).toContain('mask');
+    expect(names).toContain('hose');
+    for (const l of HERO_LAYERS) {
+      expect(l.rx + l.w).toBeLessThanOrEqual(HERO_ATLAS_SIZE[0]);
+      expect(l.ry + l.h).toBeLessThanOrEqual(HERO_ATLAS_SIZE[1]);
+      expect(l.w).toBeGreaterThan(0);
+      expect(l.h).toBeGreaterThan(0);
+      expect([0, 1, 2, 3]).toContain(l.mode);
+    }
+  });
+});
+
+describe('presets', () => {
+  it('provides Neon Dusk, Electric Alley and Sakura Circuit', () => {
+    expect(PRESETS.map((p) => p.id)).toEqual(['neon-dusk', 'electric-alley', 'sakura-circuit']);
+    expect(findPreset('neon-dusk')?.values).toEqual({});
+  });
+
+  it('only contains valid values', () => {
+    for (const p of PRESETS)
+      for (const [k, v] of Object.entries(p.values)) expect(coerce(k as keyof Settings, v), `${p.id}.${k}`).toBe(v);
+  });
+
+  it('each preset selects its own composition and palette; Neon Dusk is the default look', () => {
+    expect(DEFAULTS.preset).toBe('neon-dusk');
+    expect(DEFAULTS.composition).toBe('balcony');
+    expect(applyPreset(DEFAULTS, 'electric-alley')).toMatchObject({ composition: 'alley', palette: 'electricAlley' });
+    expect(applyPreset(DEFAULTS, 'sakura-circuit')).toMatchObject({ composition: 'vertical', palette: 'sakuraCircuit' });
+  });
+
+  it('applying Neon Dusk restores the reference look from any other preset', () => {
+    for (const p of PRESETS) {
+      const back = applyPreset(applyPreset(DEFAULTS, p.id), 'neon-dusk');
+      expect(back).toEqual({ ...DEFAULTS, preset: 'neon-dusk' });
+    }
+  });
+
+  it('never changes performance, layout or interaction settings', () => {
+    const custom: Settings = { ...DEFAULTS, fpsLimit: 30, quality: 'low', scale: 1.2, posX: 0.2, mouseInteraction: true, charSize: 9 };
+    for (const p of PRESETS) {
+      const s = applyPreset(custom, p.id);
+      for (const k of ['fpsLimit', 'quality', 'powerSaving', 'scale', 'posX', 'posY', 'mouseInteraction', 'parallax', 'charSize', 'charset'] as const)
+        expect(s[k]).toBe(custom[k]);
+    }
+  });
+
+  it('Electric Alley is rainier than Neon Dusk and Sakura Circuit is drier', () => {
+    expect(applyPreset(DEFAULTS, 'electric-alley').rain).toBeGreaterThan(DEFAULTS.rain);
+    expect(applyPreset(DEFAULTS, 'sakura-circuit').rain).toBeLessThan(DEFAULTS.rain);
+  });
+
+  it('unknown preset id leaves settings untouched', () => {
+    expect(applyPreset(DEFAULTS, 'does-not-exist')).toBe(DEFAULTS);
+  });
+});
+
+describe('Wallpaper Engine property batches', () => {
+  it('applies a single changed property', () => {
+    expect(resolveWeBatch({ fog: { value: 0.4 } })).toEqual({ fog: 0.4 });
+  });
+
+  it('converts combo values and drops unknown / invalid ones', () => {
+    const p = resolveWeBatch({ fpsLimit: { value: '30' }, bogus: { value: 1 }, quality: { value: 'nope' } });
+    expect(p).toEqual({ fpsLimit: 30 });
+  });
+
+  it('start-up batch with a non-default preset keeps the preset look (drops values equal to project defaults)', () => {
+    const p = resolveWeBatch({
+      preset: { value: 'electric-alley' },
+      rain: { value: DEFAULTS.rain }, // untouched slider, must not undo the preset's rain
+      windStrength: { value: 1.7 }, // user-modified slider, must be kept
+    });
+    expect(p).toEqual({ preset: 'electric-alley', windStrength: 1.7 });
+  });
+
+  it('start-up batch with the default preset applies everything', () => {
+    const p = resolveWeBatch({ preset: { value: 'neon-dusk' }, rain: { value: DEFAULTS.rain } });
+    expect(p).toEqual({ preset: 'neon-dusk', rain: DEFAULTS.rain });
+  });
+
+  it('a later explicit change equal to a default is still applied', () => {
+    expect(resolveWeBatch({ rain: { value: DEFAULTS.rain } })).toEqual({ rain: DEFAULTS.rain });
+  });
+});
